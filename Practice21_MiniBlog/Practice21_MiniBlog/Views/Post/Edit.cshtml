@@ -1,0 +1,16 @@
+﻿@model Practice21_MiniBlog.Models.Post
+
+<h2>Редактировать пост</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <label>Заголовок</label>
+    <input asp-for="Title" />
+
+    <label>Содержание</label>
+    <textarea asp-for="Content"></textarea>
+
+    <button type="submit">Сохранить</button>
+</form>
+

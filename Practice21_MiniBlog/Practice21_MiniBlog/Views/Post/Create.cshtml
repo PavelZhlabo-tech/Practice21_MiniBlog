@@ -1,0 +1,16 @@
+﻿@model Practice21_MiniBlog.Models.Post
+
+<h2>Создать пост</h2>
+
+<form method="post">
+    <label>Заголовок</label>
+    <input asp-for="Title" />
+    <span asp-validation-for="Title"></span>
+
+    <label>Содержание</label>
+    <textarea asp-for="Content"></textarea>
+    <span asp-validation-for="Content"></span>
+
+    <button type="submit">Создать</button>
+</form>
+
